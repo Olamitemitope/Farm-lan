@@ -1,0 +1,467 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #000;
+    padding: 20px;
+}
+
+.phone-container {
+    position: relative;
+    width: 393px;
+    height: 852px;
+    border-radius: 40px;
+    overflow: hidden;
+    background: linear-gradient(180deg, 
+        rgba(73, 134, 180, 1) 9.82%, 
+        rgba(215, 131, 59, 1) 26.61%, 
+        rgba(106, 49, 38, 1) 37.38%, 
+        rgba(40, 40, 40, 1) 50.72%);
+}
+
+/* Status Bar */
+.status-bar {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 398px;
+    height: 45px;
+    z-index: 10;
+}
+
+.notch {
+    position: absolute;
+    left: 50%;
+    top: -2px;
+    transform: translateX(-50%);
+    width: 164px;
+    height: 32px;
+}
+
+.notch img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.status-left {
+    position: absolute;
+    left: calc(16.67% - 11px);
+    top: 14px;
+    transform: translateX(-50%);
+}
+
+.status-time {
+    font-family: 'SF Pro Text', -apple-system, sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 22px;
+    letter-spacing: -0.408px;
+    color: white;
+    text-align: center;
+    width: 54px;
+    height: 20px;
+}
+
+.status-right {
+    position: absolute;
+    left: calc(83.33% - 0.3px);
+    top: 19px;
+    transform: translateX(-50%);
+    width: 77.4px;
+    height: 13px;
+}
+
+.status-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Navigation */
+.navigation {
+    position: absolute;
+    left: 24px;
+    top: 56px;
+    display: flex;
+    gap: 249px;
+    align-items: center;
+    z-index: 10;
+}
+
+.nav-button {
+    backdrop-filter: blur(17.5px);
+    background: rgba(255, 255, 255, 0.1);
+    border: 0.5px solid white;
+    border-radius: 20px;
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+}
+
+.today-button {
+    gap: 2px;
+}
+
+.today-button .chevron-icon {
+    transform: rotate(180deg) scaleY(-1);
+    width: 14px;
+    height: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.today-button .chevron-icon img {
+    width: 100%;
+    height: 100%;
+}
+
+.today-button span {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 22px;
+    letter-spacing: -0.408px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.share-button {
+    width: 24px;
+    height: 24px;
+    padding: 5px;
+}
+
+.share-button img {
+    width: 14px;
+    height: 14px;
+}
+
+/* Sun Path */
+.sun-path {
+    position: absolute;
+    left: 50%;
+    top: 126.7px;
+    transform: translateX(-50%);
+    width: 402px;
+    height: 184.8px;
+    z-index: 1;
+}
+
+.sun-path img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Main Card */
+.main-card {
+    position: absolute;
+    left: 50%;
+    top: 293px;
+    transform: translateX(-50%);
+    background: linear-gradient(to bottom, 
+        rgba(255, 255, 255, 0.5), 
+        rgba(153, 153, 153, 0.5));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    padding: 15px;
+    mix-blend-mode: overlay;
+    width: calc(100% - 40px);
+    max-width: 360px;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 27px;
+    margin-bottom: 16px;
+}
+
+.card-title {
+    font-size: 24px;
+    font-weight: 500;
+    color: white;
+    margin: 0;
+}
+
+.card-date {
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    margin: 0;
+}
+
+.card-colors {
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 16px;
+}
+
+.sunset-time {
+    position: relative;
+    height: 90px;
+    margin-bottom: 16px;
+}
+
+.time-large {
+    font-size: 64px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.4;
+}
+
+.time-period {
+    font-size: 20px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.7);
+    margin-left: 5px;
+}
+
+.metrics-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.metric-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.metric-label {
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.metric-value {
+    font-size: 14px;
+    font-weight: 500;
+    color: white;
+}
+
+.metric-with-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.temp-value {
+    display: flex;
+    align-items: center;
+}
+
+.degree-icon {
+    width: 14px;
+    height: 14px;
+    margin-left: 2px;
+}
+
+.progress-bar {
+    position: relative;
+    width: 37.6px;
+    height: 8px;
+    background: rgba(51, 51, 51, 0.6);
+    border-radius: 100px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    border-radius: 100px;
+}
+
+.cloud-cover-fill {
+    width: 17px;
+    background: linear-gradient(to left, #ee8d53, #a55d32);
+}
+
+.temperature-fill {
+    width: 32.5px;
+    background: linear-gradient(to left, #c97543, #ee8d53 50%, #ffd6be);
+}
+
+/* Sunset Gradient Bar */
+.sunset-gradient-bar {
+    position: relative;
+    width: 100%;
+    height: 44px;
+    margin-top: 16px;
+}
+
+.gradient-bar-bg {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+    width: 309.5px;
+    height: 43.7px;
+    background: rgba(51, 51, 51, 0.5);
+    border: 1px solid rgba(200, 200, 200, 0.2);
+    border-radius: 100px;
+}
+
+.gradient-bar-fill {
+    position: absolute;
+    left: calc(50% - 29.75px);
+    top: 0;
+    transform: translateX(-50%);
+    width: 250px;
+    height: 43.7px;
+    background: linear-gradient(270deg, 
+        rgba(73, 134, 180, 1) 0%, 
+        rgba(215, 131, 59, 1) 38.63%, 
+        rgba(106, 49, 38, 1) 56.17%, 
+        rgba(0, 0, 0, 1) 74.15%);
+    border-radius: 100px 15px 15px 100px;
+}
+
+/* Secondary Card */
+.secondary-card {
+    position: absolute;
+    left: 50%;
+    top: 699px;
+    transform: translateX(-50%);
+    background: rgba(255, 255, 255, 0.02);
+    border: 0.5px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 15px 20px;
+    display: flex;
+    gap: 67px;
+    align-items: center;
+    width: calc(100% - 40px);
+    max-width: 360px;
+}
+
+.secondary-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    flex: 1;
+}
+
+.secondary-label {
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+}
+
+.secondary-value {
+    font-size: 14px;
+    font-weight: 500;
+    color: white;
+    text-align: center;
+}
+
+.secondary-value.highlight {
+    color: #ee8d53;
+}
+
+.secondary-time {
+    position: relative;
+    height: 20px;
+    width: 47px;
+}
+
+.secondary-time .secondary-value {
+    position: absolute;
+    left: 15.5px;
+    top: 0;
+    transform: translateX(-50%);
+    font-size: 14px;
+}
+
+.secondary-time .secondary-period {
+    position: absolute;
+    left: 39px;
+    top: 4px;
+    transform: translateX(-50%);
+    font-size: 10px;
+    color: #c97543;
+}
+
+.secondary-item:last-child .secondary-time .secondary-value {
+    left: 0;
+    transform: none;
+}
+
+.secondary-item:last-child .secondary-time .secondary-period {
+    left: 47px;
+    top: 4px;
+    transform: translateX(-100%);
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Location Indicator */
+.location-indicator {
+    position: absolute;
+    left: 50%;
+    top: 806px;
+    transform: translateX(-50%);
+    background: linear-gradient(to right, 
+        rgba(159, 159, 159, 0.1), 
+        rgba(57, 57, 57, 0.1));
+    border: 0.5px solid rgba(255, 255, 255, 0.2);
+    border-radius: 100px;
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    mix-blend-mode: overlay;
+}
+
+.location-icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.location-indicator span {
+    font-size: 14px;
+    font-weight: 500;
+    color: white;
+    text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 430px) {
+    .phone-container {
+        width: 100%;
+        max-width: 393px;
+        height: 852px;
+    }
+    
+    .status-bar {
+        width: 100%;
+    }
+    
+    .navigation {
+        gap: 20px;
+    }
+    
+    .secondary-card {
+        gap: 20px;
+        padding: 15px;
+    }
+}
+

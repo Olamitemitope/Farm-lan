@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Today's Sunset</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="phone-container">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div class="notch">
+                <img src="https://www.figma.com/api/mcp/asset/5cf480ca-2a88-4743-b280-2cb528a689b6" alt="Notch">
+            </div>
+            <div class="status-left">
+                <div class="status-time">9:41</div>
+            </div>
+            <div class="status-right">
+                <img src="https://www.figma.com/api/mcp/asset/75095a67-8359-43b0-b1a7-033d7ec792e6" alt="Status Icons">
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="navigation">
+            <div class="nav-button today-button">
+                <div class="chevron-icon">
+                    <img src="https://www.figma.com/api/mcp/asset/a9b2d235-d9e0-43bc-b172-2e98471cb58e" alt="Chevron">
+                </div>
+                <span>Today</span>
+            </div>
+            <div class="nav-button share-button">
+                <img src="https://www.figma.com/api/mcp/asset/8ff437f4-9940-4aae-8820-f76e88deb0bc" alt="Share">
+            </div>
+        </div>
+
+        <!-- Sun Path Arc -->
+        <div class="sun-path">
+            <img src="https://www.figma.com/api/mcp/asset/0e7cbebb-beaf-45d6-a1f6-d0979ef6c74f" alt="Sun Path">
+        </div>
+
+        <!-- Main Card -->
+        <div class="main-card">
+            <div class="card-header">
+                <h1 class="card-title">Today's Sunset</h1>
+                <p class="card-date">June 23, 2025</p>
+            </div>
+            <p class="card-colors">Scarlet, Orange, Blue</p>
+            <div class="sunset-time">
+                <span class="time-large">6:47</span>
+                <span class="time-period">PM</span>
+            </div>
+            
+            <div class="metrics-row">
+                <div class="metric-item">
+                    <p class="metric-label">Golden Hour</p>
+                    <p class="metric-value">38 min</p>
+                </div>
+                <div class="metric-item">
+                    <p class="metric-label">Quality</p>
+                    <p class="metric-value">Excellent</p>
+                </div>
+            </div>
+
+            <div class="metrics-row">
+                <div class="metric-item">
+                    <p class="metric-label">Cloud Cover</p>
+                    <div class="metric-with-bar">
+                        <span class="metric-value">23%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill cloud-cover-fill"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="metric-item">
+                    <p class="metric-label">Temperature</p>
+                    <div class="metric-with-bar">
+                        <div class="temp-value">
+                            <span class="metric-value">54</span>
+                            <img src="https://www.figma.com/api/mcp/asset/01df6d21-fcb0-42da-9fd9-c4570e35b9c3" alt="°" class="degree-icon">
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill temperature-fill"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sunset Color Gradient Bar -->
+            <div class="sunset-gradient-bar">
+                <div class="gradient-bar-bg"></div>
+                <div class="gradient-bar-fill"></div>
+            </div>
+        </div>
+
+        <!-- Secondary Card -->
+        <div class="secondary-card">
+            <div class="secondary-item">
+                <p class="secondary-label">Golden Hour</p>
+                <p class="secondary-value">6:30 PM</p>
+            </div>
+            <div class="secondary-item">
+                <p class="secondary-label">Quality</p>
+                <div class="secondary-time">
+                    <span class="secondary-value highlight">6:47</span>
+                    <span class="secondary-period">PM</span>
+                </div>
+            </div>
+            <div class="secondary-item">
+                <p class="secondary-label">DUSK</p>
+                <div class="secondary-time">
+                    <span class="secondary-value">6:47</span>
+                    <span class="secondary-period">PM</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Location Indicator -->
+        <div class="location-indicator">
+            <img src="https://www.figma.com/api/mcp/asset/62975d60-9d82-4879-a988-b057072f5c5a" alt="Location Pin" class="location-icon">
+            <span>San Fransico, CA</span>
+        </div>
+    </div>
+</body>
+</html>
+
